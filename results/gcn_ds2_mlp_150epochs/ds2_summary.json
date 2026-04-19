@@ -1,0 +1,49 @@
+{
+  "device": "cpu",
+  "decoder_type": "mlp",
+  "graph_dir": "process_graphs\\ds2",
+  "output_dir": "results\\gcn_ds2_mlp_150epochs",
+  "num_files": 5,
+  "metrics_mean": {
+    "roc_auc": 0.8262435125732768,
+    "average_precision": 0.6533416346164781,
+    "f1_at_contamination": 0.6670415224913494,
+    "precision_at_k": 0.9800000000000001,
+    "recall_at_k": 0.004242424242424242,
+    "predicted_positive_rate": 0.10001296624454337,
+    "anomaly_rate": 0.09984008298396507,
+    "score_mean": 0.7880029723778187,
+    "score_std": 1.3394342838488398,
+    "final_train_loss": 0.774303650856018,
+    "num_nodes": 23137.0,
+    "num_edges": 42931.0,
+    "num_graphs": 83.0
+  },
+  "metrics_std": {
+    "roc_auc": 0.003419873797280084,
+    "average_precision": 0.0016934863664726265,
+    "f1_at_contamination": 0.0013470944206225998,
+    "precision_at_k": 0.04472135954999578,
+    "recall_at_k": 0.00019359895909089087,
+    "predicted_positive_rate": 0.0,
+    "anomaly_rate": 0.0,
+    "score_mean": 0.002306564308591732,
+    "score_std": 0.016676435969365737,
+    "final_train_loss": 0.001327348077501446,
+    "num_nodes": 0.0,
+    "num_edges": 43.24927745061182,
+    "num_graphs": 0.0
+  },
+  "hit_rates_mean": {
+    "type_0": 0.9629423344696788,
+    "type_1": 0.9641558441558443,
+    "type_2": 0.0387012987012987,
+    "type_3": 1.0
+  },
+  "topk_coverage_mean": {
+    "type_0": 9.60291928746339e-06,
+    "type_1": 0.01246753246753247,
+    "type_2": 0.00025974025974025974,
+    "type_3": 0.0
+  }
+}

@@ -1,0 +1,28 @@
+[run]
+graph_dir = "process_graphs/ds2"
+output_dir = "results/gcn_ds2_gcn_decoder"
+seed = 7
+device = "auto"
+limit = 0
+
+[data]
+drop_first_feature = true
+drop_last_feature = true
+standardize = true
+attribute_dims = [21, 1, 1, 20, 17]
+
+[model]
+hidden_dim = 64
+latent_dim = 32
+dropout = 0.2
+decoder_type = "gcn"
+
+[train]
+epochs = 150
+learning_rate = 0.001
+weight_decay = 0.00001
+log_every = 25
+
+[eval]
+contamination = 0.10
+top_k = 10

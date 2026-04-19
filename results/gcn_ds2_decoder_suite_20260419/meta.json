@@ -1,0 +1,6 @@
+{
+  "device": "cpu",
+  "num_runs": 10,
+  "num_files": 5,
+  "total_elapsed_sec": 1141.4138567447662
+}

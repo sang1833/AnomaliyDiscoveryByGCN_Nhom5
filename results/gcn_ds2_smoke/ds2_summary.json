@@ -1,0 +1,48 @@
+{
+  "device": "cpu",
+  "graph_dir": "process_graphs\\ds2",
+  "output_dir": "results\\gcn_ds2_smoke",
+  "num_files": 1,
+  "metrics_mean": {
+    "roc_auc": 0.8280575061052327,
+    "average_precision": 0.6444770346584877,
+    "f1_at_contamination": 0.666955017301038,
+    "precision_at_k": 0.9,
+    "recall_at_k": 0.003896103896103896,
+    "predicted_positive_rate": 0.10001296624454337,
+    "anomaly_rate": 0.09984008298396507,
+    "score_mean": 1.014366514970348,
+    "score_std": 1.4787141488904956,
+    "final_train_loss": 1.030210018157959,
+    "num_nodes": 23137.0,
+    "num_edges": 42915.0,
+    "num_graphs": 83.0
+  },
+  "metrics_std": {
+    "roc_auc": NaN,
+    "average_precision": NaN,
+    "f1_at_contamination": NaN,
+    "precision_at_k": NaN,
+    "recall_at_k": NaN,
+    "predicted_positive_rate": NaN,
+    "anomaly_rate": NaN,
+    "score_mean": NaN,
+    "score_std": NaN,
+    "final_train_loss": NaN,
+    "num_nodes": NaN,
+    "num_edges": NaN,
+    "num_graphs": NaN
+  },
+  "hit_rates_mean": {
+    "type_0": 0.9629327315503913,
+    "type_1": 0.9623376623376624,
+    "type_2": 0.04025974025974026,
+    "type_3": 1.0
+  },
+  "topk_coverage_mean": {
+    "type_0": 4.8014596437316946e-05,
+    "type_1": 0.011688311688311689,
+    "type_2": 0.0,
+    "type_3": 0.0
+  }
+}
